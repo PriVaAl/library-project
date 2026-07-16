@@ -1,0 +1,71 @@
+### Get all books
+GET http://localhost:3000/books
+
+### Get single book
+GET http://localhost:3000/books/PASTE_BOOK_ID_HERE
+
+### Create book
+POST http://localhost:3000/books
+Content-Type: application/json
+
+{
+  "title": "To Kill a Mockingbird",
+  "author": "Harper Lee",
+  "genre": "Fiction",
+  "publishedYear": 1960,
+  "isbn": "978-0061935466",
+  "availableCopies": 4,
+  "totalCopies": 6,
+  "description": "A story of racial injustice and childhood innocence in the American South"
+}
+
+### Update book
+PUT http://localhost:3000/books/PASTE_BOOK_ID_HERE
+Content-Type: application/json
+
+{
+  "title": "To Kill a Mockingbird",
+  "author": "Harper Lee",
+  "genre": "Classic Fiction",
+  "publishedYear": 1960,
+  "isbn": "978-0061935466",
+  "availableCopies": 2,
+  "totalCopies": 6,
+  "description": "A story of racial injustice and childhood innocence in the American South"
+}
+
+### Delete book
+DELETE http://localhost:3000/books/PASTE_BOOK_ID_HERE
+
+### Get all authors
+GET http://localhost:3000/authors
+
+### Get single author
+GET http://localhost:3000/authors/PASTE_AUTHOR_ID_HERE
+
+### Create author
+POST http://localhost:3000/authors
+Content-Type: application/json
+
+{
+  "firstName": "Harper",
+  "lastName": "Lee",
+  "nationality": "American",
+  "birthDate": "1926-04-28",
+  "biography": "American novelist widely known for To Kill a Mockingbird"
+}
+
+### Update author
+PUT http://localhost:3000/authors/PASTE_AUTHOR_ID_HERE
+Content-Type: application/json
+
+{
+  "firstName": "Harper",
+  "lastName": "Lee",
+  "nationality": "American",
+  "birthDate": "1926-04-28",
+  "biography": "Pulitzer Prize winning American novelist"
+}
+
+### Delete author
+DELETE http://localhost:3000/authors/PASTE_AUTHOR_ID_HERE
