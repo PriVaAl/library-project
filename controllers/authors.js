@@ -20,11 +20,14 @@ const getSingle = async (req, res) => {
     const authorId = new ObjectId(req.params.id);
     const result = await mongodb.getDatabase().collection('authors').find({ _id: authorId });
     result.toArray().then((authors) => {
+      if (!authors[0]) {
+        return res.status(404).json({ error: 'Author not found' });
+      }
       res.setHeader('Content-Type', 'application/json');
       res.status(200).json(authors[0]);
     });
   } catch (err) {
-    res.status(500).json({ error: err.message });
+    res.status(400).json({ error: 'Invalid ID format' });
   }
 };
 
