@@ -5,7 +5,7 @@ const doc = {
     title: 'Library API',
     description: 'API for managing a library'
   },
-  host: 'localhost:3000',
+  host: 'library-project-wjev.onrender.com',
   schemes: ['http', 'https']
 };
 
