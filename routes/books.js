@@ -1,10 +1,11 @@
 const router = require('express').Router();
 const booksController = require('../controllers/books');
+const { isAuthenticated } = require('../auth/authenticate');
 
 router.get('/', booksController.getAll);
 router.get('/:id', booksController.getSingle);
-router.post('/', booksController.createBook);
-router.put('/:id', booksController.updateBook);
-router.delete('/:id', booksController.deleteBook);
+router.post('/', isAuthenticated, booksController.createBook);
+router.put('/:id', isAuthenticated, booksController.updateBook);
+router.delete('/:id', isAuthenticated, booksController.deleteBook);
 
 module.exports = router;

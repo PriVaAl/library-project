@@ -8,5 +8,6 @@ router.get('/', (req, res) => {
 router.use('/books', require('./books'));
 router.use('/authors', require('./authors'));
 router.use('/api-docs', require('./swagger'));
+router.use('/auth', require('./auth'));
 
 module.exports = router;
